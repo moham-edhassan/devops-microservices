@@ -1,0 +1,4 @@
+com\microservicea\MicroServiceA.class
+com\microservicea\UserController.class
+com\microservicea\User.class
+com\microservicea\UserRepository.class
